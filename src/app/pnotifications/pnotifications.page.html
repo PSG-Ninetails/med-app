@@ -1,0 +1,24 @@
+<ion-header>
+    <ion-toolbar>
+        <ion-title>pnotifications</ion-title>
+        <ion-buttons slot="end">
+            <button ion-button (click)="dismiss()">
+                <span ion-text color="primary" showWhen="ios">Cancel</span>
+            </button>
+        </ion-buttons>
+    </ion-toolbar>
+</ion-header>
+
+<ion-content>
+    <ion-card *ngFor="let no of noti">
+        <ion-card-header>
+            <ion-card-subtitle>{{no.area}}</ion-card-subtitle>
+            <ion-card-title>{{no.dname}}</ion-card-title>
+        </ion-card-header>
+        <ion-card-content>
+            <p>Specialist : {{no.dtype}}</p>
+            <p>Problem : {{no.prb}}</p>
+            <p>Treatment : {{no.aid}}</p>
+        </ion-card-content>
+    </ion-card>
+</ion-content>
